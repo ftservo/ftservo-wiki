@@ -41,7 +41,7 @@ If a function address uses two bytes of data, the low byte is at the leading add
 | 3 | 0x03 | Servo major version | 1 | 10 | R |  |  |  |
 | 4 | 0x04 | Servo minor version | 1 | – | R |  |  |  |
 
-### 2.2 EPROM Configuration
+### 2.2 EEPROM Configuration
 
 | Address (DEC) | Address (HEX) | Function | Bytes | Initial value | Access | Range | Unit | Description |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -91,7 +91,7 @@ If a function address uses two bytes of data, the low byte is at the leading add
 | 52 | 0x34 | Ki | 1 | Velocity loop I coefficient (39) | R/W | 0~254 | None | Position servo mode: invalid; constant-speed motor mode: integral coefficient of the speed loop |
 | 53 | 0x35 | Undefined | 1 | – | R/W | – | – |  |
 | 54 | 0x36 | Undefined | 1 | – | R/W | – | – |  |
-| 55 | 0x37 | Lock flag | 1 | 1 | R/W | 0~1 | None | Write 0 to close the write lock: values written to EPROM addresses persist after power-off; write 1 to open the write lock: values written to EPROM addresses do not persist |
+| 55 | 0x37 | Lock flag | 1 | 1 | R/W | 0~1 | None | Write 0 to close the write lock: values written to EEPROM addresses persist after power-off; write 1 to open the write lock: values written to EEPROM addresses do not persist |
 
 ### 2.4 SRAM Feedback
 

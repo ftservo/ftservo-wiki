@@ -39,7 +39,7 @@ For the full frame format and instruction set, see [Bus Protocol](../protocol/in
 | 2 | 0x2 | 40003 | Firmware release date (year) | 2 | – | R |  |  |  |
 | 3 | 0x3 | 40004 | Firmware release date (month) | 2 | – | R |  |  |  |
 
-### 2.2 EPROM Configuration
+### 2.2 EEPROM Configuration
 
 | Address (DEC) | Address (HEX) | Address (PLC) | Function | Bytes | Initial value | Access | Range | Unit | Description |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -65,7 +65,7 @@ For the full frame format and instruction set, see [Bus Protocol](../protocol/in
 | 130 | 0x82 | 40131 | Acceleration | 2 | Acceleration default value | R/W | 0~65535 | 8.79°/s² | If set to 0 the servo accelerates at its maximum acceleration; assigned at power-on from the "acceleration default value (405)" |
 | 131 | 0x83 | 40132 | Running speed | 2 | Speed default value | R/W | 0~65535 | 0.732RPM | Assigned at power-on from the "speed default value (406)" |
 | 132 | 0x84 | 40133 | Torque limit | 2 | Torque limit default value | R/W | 0~1000 | 0.1% | The initial value is assigned at power-on from the torque limit default value (0x194); you can modify it to control the maximum torque output. Note that changing this torque limit also affects the rotation speed, reducing the maximum no-load speed proportionally |
-| 133 | 0x85 | 40134 | Lock flag | 2 | 1 | R/W | 0~1/128 | None | Write 0 to close the EPROM write lock: values written to EPROM addresses persist after power-off; write 1 to open the write lock: values written to EPROM addresses do not persist; write 128 to close the factory-parameter write lock |
+| 133 | 0x85 | 40134 | Lock flag | 2 | 1 | R/W | 0~1/128 | None | Write 0 to close the EEPROM write lock: values written to EEPROM addresses persist after power-off; write 1 to open the write lock: values written to EEPROM addresses do not persist; write 128 to close the factory-parameter write lock |
 | 134 | 0x86 | 40135 | Fault reset | 2 | 0 | R/W | 0~65535 | None | Setting the corresponding bit to 1 resets that fault; on success the corresponding bit is cleared; see Special Byte Explanation for details |
 
 ### 2.4 SRAM Feedback

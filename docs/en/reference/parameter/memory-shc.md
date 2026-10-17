@@ -63,7 +63,7 @@ The CANopen object dictionary (OD: Object Dictionary) is the most central concep
 | 1008h | 00h | Device vendor name | R | str | – |  | – | 15-byte string |
 | 1009h | 00h | Device hardware model | R | str | – |  | – | 15-byte string |
 | 1010h | 00h | Save parameters | R | U8 | – | 1 | – |  |
-| 1010h | 01h | Save all parameters | R/W | U32 | – | – | – | "save" saves all parameters to EPROM |
+| 1010h | 01h | Save all parameters | R/W | U32 | – | – | – | "save" saves all parameters to EEPROM |
 | 1011h | 00h | Restore parameters | R | U8 | – | 1 | – |  |
 | 1011h | 01h | Restore all parameters | R/W | U32 | – | – | – | "load" restores all parameters to the factory defaults |
 | 1014h | 00h | EMCY message COB-ID | R | U32 | – | 80h+NodeID | – |  |

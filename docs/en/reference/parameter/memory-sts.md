@@ -43,7 +43,7 @@ If a function address uses two bytes of data, the low byte is at the leading add
 | 3 | 0x03 | Servo major version | 1 | – | R |  |  |  |
 | 4 | 0x04 | Servo minor version | 1 | – | R |  |  |  |
 
-### 2.2 EPROM Configuration
+### 2.2 EEPROM Configuration
 
 | Address (DEC) | Address (HEX) | Function | Bytes | Initial value | Access | Range | Unit | Description |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |

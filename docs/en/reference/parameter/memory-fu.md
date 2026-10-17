@@ -96,7 +96,7 @@ Request frame target ID: 64
 Request frame data: 00 01 02 C0(parameter address:0001,parameter length:02)
 Request frame tail: C0
 Response frame priority: 18
-Response response frame type: FA(250)
+Response frame type: FA(250)
 Response frame source ID: 64
 Response frame target ID: 01
 Response frame data: 00 02 4E 28 07 D1(read status:00,parameter length:02,parameter data 0:4E28,parameter data 1:07D1)
@@ -140,7 +140,7 @@ Storage area: SRAM, access: read/write, read/write condition: none
 | 1 | 7 | Torque limit | 0~4800 | Default torque limit | The default value is 4800 |
 | 1 | 8 | Status reset | 0~65535 | 0 | See the bit description under "Status reset" |
 | 1 | 9 | Torque switch | 0~1 | 0 | 0 switches torque off, 1 switches torque on; in servo mode 0 the UAVCAN command switches torque on automatically |
-| 1 | 10 | Read/write lock flag | 0~11 | 0 | Unlock flag for writes to the EPROM parameter area; the unlock value is the corresponding page number |
+| 1 | 10 | Read/write lock flag | 0~11 | 0 | Unlock flag for writes to the EEPROM parameter area; the unlock value is the corresponding page number |
 | 1 | 11 | Read/write lock password | -32768~32767 | 0 |  |
 | 1 | 12 | CAN function switch bits | 0~7 | CAN function switch bits default | See the bit description under "CAN function switch bits" |
 
@@ -210,7 +210,7 @@ Storage area: SRAM, access: read only, read/write condition: none
 
 ### 3.4 Communication Parameters
 
-Storage area: EPROM, access: read/write, read/write condition: torque switch=0 && read/write lock flag=3
+Storage area: EEPROM, access: read/write, read/write condition: torque switch=0 && read/write lock flag=3
 
 | Page | Index | Function | Range | Default | Value description |
 | --- | --- | --- | --- | --- | --- |
@@ -234,7 +234,7 @@ Storage area: EPROM, access: read/write, read/write condition: torque switch=0 &
 
 ### 3.5 Configuration Parameters
 
-Storage area: EPROM, access: read/write, read/write condition: torque switch=0 && read/write lock flag=4
+Storage area: EEPROM, access: read/write, read/write condition: torque switch=0 && read/write lock flag=4
 
 | Page | Index | Function | Range | Default | Value description |
 | --- | --- | --- | --- | --- | --- |
@@ -256,7 +256,7 @@ Storage area: EPROM, access: read/write, read/write condition: torque switch=0 &
 
 ### 3.6 RCPWM Parameters
 
-Storage area: EPROM, access: read/write, read/write condition: torque switch=0 && read/write lock flag=4
+Storage area: EEPROM, access: read/write, read/write condition: torque switch=0 && read/write lock flag=4
 
 | Page | Index | Function | Range | Default | Value description |
 | --- | --- | --- | --- | --- | --- |
@@ -288,7 +288,7 @@ Storage area: EPROM, access: read/write, read/write condition: torque switch=0 &
 
 ### 3.7 Protection Parameters
 
-Storage area: EPROM, access: read/write, read/write condition: torque switch=0 && read/write lock flag=7
+Storage area: EEPROM, access: read/write, read/write condition: torque switch=0 && read/write lock flag=7
 
 | Page | Index | Function | Range | Default | Value description |
 | --- | --- | --- | --- | --- | --- |
@@ -323,7 +323,7 @@ Storage area: EPROM, access: read/write, read/write condition: torque switch=0 &
 
 ### 3.8 PID Parameters
 
-Storage area: EPROM, access: read/write, read/write condition: torque switch=0 && read/write lock flag=8
+Storage area: EEPROM, access: read/write, read/write condition: torque switch=0 && read/write lock flag=8
 
 | Page | Index | Function | Range | Default | Value description |
 | --- | --- | --- | --- | --- | --- |

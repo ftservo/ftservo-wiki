@@ -41,7 +41,7 @@ If a function address uses two bytes of data, the high byte is at the leading ad
 | 3 | 0x03 | Servo major version | 1 | – | R |  |  |  |
 | 4 | 0x04 | Servo minor version | 1 | – | R |  |  |  |
 
-### 2.2 EPROM Configuration
+### 2.2 EEPROM Configuration
 
 | Address (DEC) | Address (HEX) | Function | Bytes | Initial value | Access | Range | Unit | Description |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -78,7 +78,7 @@ If a function address uses two bytes of data, the high byte is at the leading ad
 | 42 | 0x2A | Goal position | 2 | 0 | R/W | 0~1023 | Step | Each step is one minimum resolution angle; absolute position control; the maximum corresponds to the maximum effective angle |
 | 44 | 0x2C | Running time | 2 | 0 | R/W | 0~9999/-1000~1000 | 1ms/0.1% | Time to move from the current position to the goal position; effective when the running speed is 0; in motor mode the running time sets the motor output PWM duty cycle, BIT10 is the direction bit |
 | 46 | 0x2E | Running speed | 2 | Factory default maximum speed | R/W | 0~1000 | Step/s | Number of steps moved per unit time (per second) |
-| 48 | 0x30 | Lock flag | 1 | 1 | R/W | 0~1 | None | Write 0 to close the write lock: values written to EPROM addresses persist after power-off; write 1 to open the write lock: values written to EPROM addresses do not persist |
+| 48 | 0x30 | Lock flag | 1 | 1 | R/W | 0~1 | None | Write 0 to close the write lock: values written to EEPROM addresses persist after power-off; write 1 to open the write lock: values written to EEPROM addresses do not persist |
 | 49~56 | 0x32~0x36 | Undefined | 1 |  |  |  |  |  |
 
 ### 2.4 SRAM Feedback

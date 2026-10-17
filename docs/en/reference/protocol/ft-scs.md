@@ -148,7 +148,7 @@ Parameter: 05 01(ID address, new ID value)
 Check Sum: F4
 ```
 
-Because the instruction is sent with the broadcast ID, no data is returned. In addition, the memory table EPROM has a protection lock switch; it must be turned off (set to 0) before changing the ID, otherwise the example ID will not be saved after power-off. For details, consult the memory table or operation manual of the specific servo model.
+Because the instruction is sent with the broadcast ID, no data is returned. In addition, the memory table EEPROM has a protection lock switch; it must be turned off (set to 0) before changing the ID, otherwise the example ID will not be saved after power-off. For details, consult the memory table or operation manual of the specific servo model.
 
 **Example 4: control servo ID1 to rotate to position 2048 at a speed of 1000 steps per second. The start address of the goal position in the memory table is 0x2A, so six consecutive bytes of data are written starting at address 0x2A.**
 
@@ -390,7 +390,7 @@ instruction frame: FF FF 01 02 06 F6(send in hexadecimal)
 status frame: FF FF 01 02 00 FC(displayed in hexadecimal)
 ```
 
-**Note: unlock the eprom parameters before restoring the servo parameters.**
+**Note: unlock the EEPROM parameters before restoring the servo parameters.**
 
 ### 4.11 Parameter backup instruction
 
@@ -406,7 +406,7 @@ instruction frame: FF FF 01 02 09 F3(send in hexadecimal)
 status frame: FF FF 01 02 00 FC(displayed in hexadecimal)
 ```
 
-**Note: unlock the eprom parameters before backing up the servo parameters.**
+**Note: unlock the EEPROM parameters before backing up the servo parameters.**
 
 ### 4.12 Restart instruction
 

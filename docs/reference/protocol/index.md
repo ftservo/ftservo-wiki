@@ -1,6 +1,20 @@
 # 通信协议
 
-飞特总线舵机通过带设备 ID 的串行数据包通信。SCS/SCSCL、STS、SMS 和 HLS 系列共用基础指令框架，但物理接口、字节顺序和内存表并不完全相同。开发前请先根据[系列与接口](../../products/series.md)确认所用应用层。
+飞特舵机的通信协议不止一种：串口总线系列（SCS/SCSCL、STS、SMS、HLS）共用 **FT-SCS 自定义协议**，SMSMB 系列使用标准 **MODBUS-RTU**，FU 系列使用 **UAVCAN**，SHC 系列使用 **CANopen**；另有把 FT-SCS 系列舵机接入 CAN 总线的转换协议。各协议的数据包格式互不相同，先按下表对号入座，再进入对应页面；**本页下文介绍的是 FT-SCS 自定义协议的要点**。
+
+## 协议总览
+
+| 协议 | 适用系列 | 物理接口 | 详细页面 |
+| --- | --- | --- | --- |
+| FT-SCS 自定义协议 | SCS/SCSCL、STS、SMS、HLS | 半双工 TTL / RS-485 | [FT-SCS 自定义协议](ft-scs.md) |
+| MODBUS-RTU | SMSMB | RS-485 | [MODBUS-RTU协议](modbus.md) |
+| UAVCAN | FU | CAN | [UAVCAN通信协议](uavcan.md) |
+| CANopen | SHC | CAN | [舵机CANOPEN完整通信协议](canopen.md) |
+| CAN2.0A转FTSCS1.0 | FT-SCS 系列舵机经转换模块接入 CAN | CAN 2.0A | [CAN2.0A转FTSCS1.0 协议](can-ftscs.md) |
+
+开发前请先根据[系列与接口](../../products/series.md)确认所用系列与协议，再核对内存表（见[内存表参数](../parameter/index.md)）。
+
+本页以下各节——数据包格式、指令集、波特率编码、应用层与字节顺序——均为 **FT-SCS 自定义协议**的内容（完整官方转录见 [FT-SCS 自定义协议](ft-scs.md)）；MODBUS-RTU、UAVCAN、CANopen 的帧格式与指令各不相同，以各自页面为准。
 
 ## 数据包格式
 
@@ -58,7 +72,7 @@ Checksum = ~(ID + Length + Instruction/Status + Parameters/Data) & 0xFF
 
 ## 应用层与字节顺序
 
-| 系列 | 物理接口 | SDK 应用层 | 16 位数据序列化 |
+| 系列 | 物理接口 | SDK 类 | 16 位数据序列化 |
 | --- | --- | --- | --- |
 | SCS / SCSCL | 半双工 TTL | `SCSCL` | 高字节在前 |
 | STS | 半双工 TTL | `SMS_STS` | 低字节在前 |
@@ -96,4 +110,4 @@ Checksum = ~(ID + Length + Instruction/Status + Parameters/Data) & 0xFF
 
 - [FTServo Arduino SDK](https://github.com/ftservo/FTServo_Arduino)
 - [飞特通信协议与内存表服务页](https://www.feetechrc.com/en/letter-of-agreement.html)
-- [调试板与转换器](../../tools/adapters.md)
+- [调试板与适配器](../../tools/adapters.md)
