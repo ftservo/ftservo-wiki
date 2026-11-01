@@ -7,6 +7,8 @@ hide:
 
 不要只按“公斤扭矩”选舵机。一个可落地的选型至少要同时满足接口、电压、持续负载、速度、尺寸、行程、反馈和环境条件。
 
+还没决定系列？先看[系列与接口](series.md)了解各系列的定位、协议与接口差异。
+
 ## 舵机选型器
 
 <div id="ft-servo-selector" class="ft-selector" data-locale="zh">

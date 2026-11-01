@@ -24,7 +24,7 @@
 
 ## 选择应用层
 
-系列入口：**SCS** → Python `scscl`；Arduino / C++ `SCSCL`。参阅[系列内存表指南](../../../reference/memory-scscl.md)与[数据包协议](../../../reference/protocol.md)。这里仅确定系列入口，不代表已确认本型号及固件的寄存器地址、单位或模式。
+系列入口：**SCS** → Python `scscl`；Arduino / C++ `SCSCL`。参阅[系列内存表指南](../../../reference/parameter/memory-scscl.md)与[数据包协议](../../../reference/protocol/index.md)。这里仅确定系列入口，不代表已确认本型号及固件的寄存器地址、单位或模式。
 
 | 开发环境 | 已有指南 |
 | --- | --- |

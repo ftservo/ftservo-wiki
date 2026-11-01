@@ -10,14 +10,6 @@ edit_uri: edit/main/docs/
 not_in_nav: |
   products/models/**/*.md
   en/products/models/**/*.md
-  reference/protocol.md
-  reference/memory-hls.md
-  reference/memory-scscl.md
-  reference/memory-sms-sts.md
-  en/reference/protocol.md
-  en/reference/memory-hls.md
-  en/reference/memory-scscl.md
-  en/reference/memory-sms-sts.md
 
 theme:
   name: material
@@ -74,9 +66,9 @@ plugins:
                     - ST: products/datasheets/st.md
             - 开始使用:
                 - getting-started/index.md
+                - 供电与接线: getting-started/wiring.md
                 - 总线舵机入门: getting-started/bus.md
                 - PWM 舵机入门: getting-started/pwm.md
-                - 供电与接线: getting-started/wiring.md
                 - 第一次运动: getting-started/first-motion.md
             - 程序开发:
                 - sdk/index.md
@@ -128,9 +120,9 @@ plugins:
                     - ST: products/datasheets/st.md
             - Get Started:
                 - getting-started/index.md
+                - Power and wiring: getting-started/wiring.md
                 - Bus servo setup: getting-started/bus.md
                 - PWM servo setup: getting-started/pwm.md
-                - Power and wiring: getting-started/wiring.md
                 - First motion: getting-started/first-motion.md
             - Software Development:
                 - sdk/index.md
@@ -190,7 +182,7 @@ validation:
   anchors: warn
 
 extra_css:
-  - stylesheets/extra.css?v=ec9838ea56
+  - stylesheets/extra.css?v=57fc517411
 extra_javascript:
   - javascripts/language-redirect.js?v=31c7d2eb41
   - javascripts/servo-selector-data.js?v=1152259ae5

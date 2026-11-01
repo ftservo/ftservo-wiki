@@ -63,7 +63,7 @@ The CANopen object dictionary (OD: Object Dictionary) is the most central concep
 | 1008h | 00h | Device vendor name | R | str | – |  | – | 15-byte string |
 | 1009h | 00h | Device hardware model | R | str | – |  | – | 15-byte string |
 | 1010h | 00h | Save parameters | R | U8 | – | 1 | – |  |
-| 1010h | 01h | Save all parameters | R/W | U32 | – | – | – | "save" saves all parameters to EPROM |
+| 1010h | 01h | Save all parameters | R/W | U32 | – | – | – | "save" saves all parameters to EEPROM |
 | 1011h | 00h | Restore parameters | R | U8 | – | 1 | – |  |
 | 1011h | 01h | Restore all parameters | R/W | U32 | – | – | – | "load" restores all parameters to the factory defaults |
 | 1014h | 00h | EMCY message COB-ID | R | U32 | – | 80h+NodeID | – |  |
@@ -268,7 +268,7 @@ The CANopen object dictionary (OD: Object Dictionary) is the most central concep
 
 ### 3.5 Servo Status
 
-\*Servo status: 0 means normal, 1 means abnormal
+**Servo status**: 0 means normal, 1 means abnormal
 
 **Bit / weight**: Description
 
@@ -322,3 +322,8 @@ Fault reset: 0 invalid, 1 means reset
 - BIT7 (128): Reset magnetic encoder state; when the magnetic encoder is connected normally, writing 128 to the status reset resets the magnetic encoder state
 - BIT14 (16384): Turn-count reset; writing 16384 to the status reset returns the servo to the single-turn position
 - BIT15 (32768): Centre setting; writing 32768 to the status reset sets the current position as the 8192 centre
+
+## Source Definition
+
+- This series uses CANopen; any standard CANopen master can access the object dictionary on this page
+- The official Arduino library (`FTServo_Arduino`) does not cover this series; register meanings follow the object dictionary on this page

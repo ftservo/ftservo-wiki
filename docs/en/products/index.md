@@ -7,6 +7,8 @@ hide:
 
 Do not select a servo by headline stall torque alone. A viable choice must satisfy interface, voltage, continuous load, speed, size, travel, feedback and environment requirements together.
 
+Not sure which family you need? Start with [Families and interfaces](series.md) for how they differ in positioning, protocol and interface.
+
 ## Servo selector
 
 <div id="ft-servo-selector" class="ft-selector" data-locale="en">
